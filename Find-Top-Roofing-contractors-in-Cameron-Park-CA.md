@@ -1,4 +1,4 @@
-Palmer & Son's Construction Inc, the eminent [Roofing contractors in Cameron Park CA](https://goo.gl/maps/5tE8zQTYspLK8mdH9), and a distinguished Construction company in the region, stands as a beacon of excellence in the home improvement industry. As we navigate through the diverse services offered by us including Roofing contractors near you, Kitchen Remodeling service, and Residential Roofing, the commitment to transforming homes with precision and care becomes evident.
+Palmer & Son's Construction Inc, the eminent **[Roofing contractors in Cameron Park CA](https://goo.gl/maps/5tE8zQTYspLK8mdH9)**, and a distinguished Construction company in the region, stands as a beacon of excellence in the home improvement industry. As we navigate through the diverse services offered by us including Roofing contractors near you, Kitchen Remodeling service, and Residential Roofing, the commitment to transforming homes with precision and care becomes evident.
 
 **Our services**
 •	Roofing contractors
@@ -38,7 +38,7 @@ We aren’t just a Construction company; it's a symbol of transformative constru
 
 ## In conclusion
 
-Palmer & Son's Construction Inc transcends the traditional role of contractors; they are partners in the journey of home transformation. As Roofing contractors in Cameron Park CA and a trusted Construction company, their commitment to excellence shines through in every project. Choose us for a [Construction company in Cameron Park CA](https://github.com/PalmerSonsConstruction/PalmerSonsConstruction/wiki/palmernsons.com), where your vision meets meticulous craftsmanship, creating homes that resonate with style and functionality.
+Palmer & Son's Construction Inc transcends the traditional role of contractors; they are partners in the journey of home transformation. As Roofing contractors in Cameron Park CA and a trusted Construction company, their commitment to excellence shines through in every project. Choose us for a **[Construction company in Cameron Park CA](https://github.com/PalmerSonsConstruction/PalmerSonsConstruction/wiki/palmernsons.com)**, where your vision meets meticulous craftsmanship, creating homes that resonate with style and functionality.
 
 ## FAQS
 
